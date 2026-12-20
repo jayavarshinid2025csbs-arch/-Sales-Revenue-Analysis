@@ -23,5 +23,5 @@ An interactive Sales & Revenue Analysis Dashboard developed using Microsoft Powe
 - Business Intelligence
 - Dashboard Development
 - Data Interpretation
-- 
+  
 The Power BI file is included in this repository.
